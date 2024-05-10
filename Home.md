@@ -8,7 +8,9 @@ Welcome to the EV-Insight wiki!
 | 2 | Create an application with a little bit of function with all items in the window | application display the tkinter design |
 | 3 | Finished the function with showing graph | The application is useable and shows all of the graph distribution |
 | 4 | Make UI more colorful and upgrade from textbox to treeview | decorate the UI and upgrade some feature |
+## UML Diagram
 
+## Sequence Diagram
 
 
 
