@@ -22,7 +22,7 @@ Welcome to the EV-Insight wiki!
    - python main.py
 
 ## UML Diagram
-[UML Diagram](UML and Sequence Diagram/UML diagram.png)
+![UML Diagram](UML and Sequence Diagram/UML diagram.png)
 ## Sequence Diagram
 
 
