@@ -22,7 +22,7 @@ Welcome to the EV-Insight wiki!
    - python main.py
 
 ## UML Diagram
-
+[EV Insight](https://docs.google.com/document/d/1hZH0-MtN54KPVsy2J862LROSE2e3uJKJbsFvPYLEDMU/edit?usp=sharing)
 ## Sequence Diagram
 
 
