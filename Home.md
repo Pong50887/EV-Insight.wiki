@@ -9,9 +9,6 @@ Welcome to the EV-Insight wiki!
 | 3 | Finished the function with showing graph | The application is useable and shows all of the graph distribution |
 | 4 | Make UI more colorful and upgrade from textbox to treeview | decorate the UI and upgrade some feature |
 
-## UML Diagram
-![UML Diagram](https://github.com/Pong50887/EV-Insight/blob/main/UML%20and%20Sequence%20Diagram/UML%20diagram.png)
-## Sequence Diagram
 
 
 
